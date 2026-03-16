@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Eshwar College AI Chatbot - College Enquiry System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-section">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h1>SECE ChatBot</h1>
+                <p>College Enquiry System</p>
+            </div>
+
+            <nav class="quick-links">
+                <h3>Quick Links</h3>
+                <button class="quick-link-btn" data-query="admission eligibility">
+                    <i class="fas fa-clipboard-list"></i> Admission
+                </button>
+                <button class="quick-link-btn" data-query="fee structure cost">
+                    <i class="fas fa-dollar-sign"></i> Fees
+                </button>
+                <button class="quick-link-btn" data-query="placements package">
+                    <i class="fas fa-briefcase"></i> Placements
+                </button>
+                <button class="quick-link-btn" data-query="accreditation nba naac">
+                    <i class="fas fa-certificate"></i> Accreditation
+                </button>
+                <button class="quick-link-btn" data-query="infrastructure facilities lab">
+                    <i class="fas fa-building"></i> Infrastructure
+                </button>
+                <button class="quick-link-btn" data-query="hostel accommodation">
+                    <i class="fas fa-home"></i> Hostel
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button class="clear-btn" id="clearBtn">
+                    <i class="fas fa-trash"></i> Clear Chat
+                </button>
+                <button class="help-btn" id="helpBtn">
+                    <i class="fas fa-question-circle"></i> Help
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <!-- Header -->
+            <div class="chat-header">
+                <div class="header-content">
+                    <h2>Sri Eshwar College of Engineering</h2>
+                    <p class="status">
+                        <span class="status-dot"></span> Online
+                    </p>
+                </div>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="messages-area" id="messagesArea">
+                <div class="welcome-message">
+                    <div class="bot-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h2>Welcome to SECE ChatBot!</h2>
+                    <p>An advanced AI-powered system powered by sophisticated NLP</p>
+                    <p>I can help you with:</p>
+                    <ul>
+                        <li>✨ Admissions & Eligibility</li>
+                        <li>💰 Fee Structure & Scholarships</li>
+                        <li>🏆 Accreditations & Rankings</li>
+                        <li>💼 Placements & Careers</li>
+                        <li>🏢 Infrastructure & Facilities</li>
+                    </ul>
+                    <p class="welcome-subtitle">Ask me anything about Sri Eshwar College of Engineering! I use semantic understanding to provide comprehensive answers.</p>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="userInput" 
+                        class="chat-input" 
+                        placeholder="Type your question here..."
+                        autocomplete="off"
+                    >
+                    <button class="send-btn" id="sendBtn" title="Send message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                
+                <!-- Suggestions Box -->
+                <div class="suggestions-box" id="suggestionsBox" style="display: none;">
+                    <p class="suggestions-label">Suggested Questions:</p>
+                    <div class="suggestions-list" id="suggestionsList"></div>
+                </div>
+
+                <div class="input-footer">
+                    <small>Press Enter to send or click the send button</small>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Help Modal -->
+    <div class="modal" id="helpModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Help & Information</h2>
+                <button class="close-btn" id="closeHelpBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>How to Use This Chatbot</h3>
+                <p>This advanced AI-powered chatbot uses sophisticated Natural Language Processing to answer your questions about Sri Eshwar College of Engineering.</p>
+                
+                <h4>✨ Advanced Features:</h4>
+                <ul>
+                    <li><strong>Semantic Understanding:</strong> The AI understands the meaning behind your questions, not just keywords</li>
+                    <li><strong>Intent Detection:</strong> Automatically routes your question to the appropriate department</li>
+                    <li><strong>Comprehensive Answers:</strong> Combines multiple sources for complete information</li>
+                    <li><strong>Confidence Scoring:</strong> Shows how confident the AI is about its answer</li>
+                    <li><strong>Smart Suggestions:</strong> Recommends follow-up questions you might ask</li>
+                </ul>
+
+                <h4>Tips for Better Results:</h4>
+                <ul>
+                    <li>Ask clear, specific questions</li>
+                    <li>Use common keywords like "admission", "fees", "placements", "hostel"</li>
+                    <li>Ask complex questions - the AI handles multi-part queries</li>
+                    <li>If you don't get an answer, try rephrasing your question</li>
+                    <li>Use the quick links on the left for common topics</li>
+                </ul>
+
+                <h4>Example Questions:</h4>
+                <ul>
+                    <li>"What is the fee structure for B.Tech?"</li>
+                    <li>"Tell me about placements and top recruiters"</li>
+                    <li>"Does SECE have NBA accreditation and what's the NIRF ranking?"</li>
+                    <li>"What are the hostel facilities and how do I apply?"</li>
+                    <li>"How can I contact admissions and what about lateral entry?"</li>
+                </ul>
+
+                <h4>Available Information Categories:</h4>
+                <ul>
+                    <li><strong>Admissions:</strong> Eligibility, application process, entry requirements</li>
+                    <li><strong>Fees:</strong> Course costs, payment options, scholarships</li>
+                    <li><strong>Accreditations:</strong> NBA, NAAC, NIRF rankings, Anna University affiliation</li>
+                    <li><strong>Placements:</strong> Statistics, salary packages, top recruiters</li>
+                    <li><strong>Infrastructure:</strong> Labs, facilities, hostels, library</li>
+                </ul>
+
+                <h4>Contact Information:</h4>
+                <p>
+                    <strong>Email:</strong> admissions@sece.edu.in<br>
+                    <strong>Phone:</strong> +91-XXXXX-XXXXX<br>
+                    <strong>Website:</strong> www.sece.edu.in
+                </p>
+            </div>
+            <div class="modal-footer">
+                <button class="close-modal-btn" id="closeHelpBtnFooter">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

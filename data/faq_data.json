@@ -1,0 +1,368 @@
+{
+  "college_info": {
+    "name": "Sri Eshwar College of Engineering",
+    "abbreviation": "SECE",
+    "location": "Coimbatore, Tamil Nadu, India",
+    "establishment_year": "2009",
+    "affiliation": "Anna University",
+    "campus_size": "25 acres",
+    "total_students": "2500+",
+    "faculty_strength": "180+",
+    "postal_code": "641202",
+    "contact_email": "admissions@sece.edu.in",
+    "contact_phone": "+91-422-2617300",
+    "website": "www.sece.edu.in"
+  },
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What are the admission eligibility criteria for B.Tech at Sri Eshwar College?",
+      "keywords": ["admission", "eligibility", "btech", "requirements", "10+2", "student", "register"],
+      "intent": "ADMISSION",
+      "answer": "To get admission for B.Tech at Sri Eshwar College of Engineering, you must:\n- Have passed 10+2 in Science stream (Physics, Chemistry, Mathematics)\n- Be eligible for TNEA counselling\n- Secure a valid JEE Main score (as per TNEA guidelines)\n- Follow the Anna University regulations\n- We also offer lateral entry for diploma holders through TANCET\nFor more details, visit our admissions portal or contact our office."
+    },
+    {
+      "id": 2,
+      "question": "What engineering specializations do you offer?",
+      "keywords": ["specializations", "branches", "departments", "programs", "engineering", "studies"],
+      "intent": "COURSES",
+      "answer": "Sri Eshwar College of Engineering offers B.Tech in:\n- Civil Engineering\n- Mechanical Engineering\n- Electrical and Electronics Engineering (EEE)\n- Electronics and Communication Engineering (ECE)\n- Computer Science and Engineering (CSE)\n- Information Technology (IT)\n\nAll programs are 4-year courses with laboratory work and internship opportunities. We also offer M.Tech programs in selected specializations."
+    },
+    {
+      "id": 3,
+      "question": "What is the detailed fee structure for B.Tech?",
+      "keywords": ["fee", "fees", "tuition", "cost", "price", "btech", "payment", "semester", "expense"],
+      "intent": "FEES",
+      "answer": "The fee structure for B.Tech at Sri Eshwar College is:\n- Total tuition fee for 4 years: ₹1,72,000 (approximately ₹43,000 per year)\n- Semester-wise breakdown: ₹21,500 per semester\n- Lab and Practical fees: Included in tuition\n- Hostel accommodation: ₹40,000 per year (boys), ₹40,000 per year (girls)\n- Mess charges: ₹15,000 per year\n- Total estimate (with hostel): ₹2,27,000 for 4 years\n\nPayment options: We accept annual, semester-wise, or installment payments. Fee waivers available for merit and economically weak students."
+    },
+    {
+      "id": 4,
+      "question": "What are your college accreditations and certifications?",
+      "keywords": ["accreditation", "nba", "accredited", "quality", "certified", "approval", "naac"],
+      "intent": "ACCREDITATION",
+      "answer": "Sri Eshwar College of Engineering holds prestigious accreditations:\n- AICTE (All India Council for Technical Education) approval for all branches\n- NBA (National Board of Accreditation) accreditation for Civil, Mechanical, ECE, and CSE\n- NAAC++ accreditation for institutional quality\n- Anna University affiliation ensuring degree recognition\n- ISO 9001:2015 certified for quality management\n\nThese accreditations guarantee our curriculum meets national standards and our degrees are recognized globally."
+    },
+    {
+      "id": 5,
+      "question": "What is your NIRF ranking and other rankings?",
+      "keywords": ["nirf", "ranking", "ranked", "2024", "position", "achievement", "score"],
+      "intent": "ACCREDITATION",
+      "answer": "Sri Eshwar College of Engineering rankings:\n- NIRF Overall Ranking 2024: 201-300 bracket\n- NIRF Engineering Category 2024: Ranked in top 300\n- Outlook India Ranking: Among top engineering colleges in Tamil Nadu\n- Times Higher Education rankings: Featured in India rankings\n\nThese rankings reflect our commitment to academic excellence, research, and student development. We consistently improve our standing year after year."
+    },
+    {
+      "id": 6,
+      "question": "Tell me about the placement statistics and campus recruitment.",
+      "keywords": ["placement", "package", "highest", "average", "record", "jobs", "recruitment", "companies"],
+      "intent": "PLACEMENTS",
+      "answer": "Our placement statistics are impressive:\n- Placement rate: 90%+ students successfully placed\n- Highest package offered: ₹44 LPA\n- Average package: ₹10 LPA\n- Median package: ₹8.5 LPA\n\nTop recruiters include: TCS, Infosys, Wipro, Microsoft, Amazon, Goldman Sachs, Accenture, Cognizant, HCL, Tech Mahindra, and many core engineering companies. Students get placed in roles like Software Developer, Data Scientist, DevOps Engineer, Solutions Architect, and Graduate Engineer."
+    },
+    {
+      "id": 7,
+      "question": "Which companies visit the campus for recruitment?",
+      "keywords": ["companies", "recruiters", "placement", "hiring", "interview", "job", "opportunities"],
+      "intent": "PLACEMENTS",
+      "answer": "Major companies that visit our campus include:\n- IT Services: TCS, Infosys, Wipro, Cognizant, Accenture, Tech Mahindra, HCL, IBM\n- Product Companies: Microsoft, Amazon, Google (for internships), Adobe\n- Finance: Goldman Sachs, JP Morgan, Barclays, Deutsche Bank\n- Consulting: BCG, Deloitte, McKinsey\n- Core Engineering: L&T, Siemens, ABB, Bharat Electronics\n- Startups: Multiple funded startups recruit from our campus\n\nOur placement cell actively coordinates with 200+ companies annually. The recruitment process includes: written tests, technical interviews, and HR rounds."
+    },
+    {
+      "id": 8,
+      "question": "Tell me about hostel facilities for boys.",
+      "keywords": ["hostel", "boys hostel", "accommodation", "facilities", "dormitory", "room"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Boys Hostel Facilities at SECE:\n- 10+ hostel blocks with modern amenities\n- Single, double, and sharing room options\n- Every room has: WiFi, attached bathroom, study desk, cupboard, bed\n- High-speed internet (100 Mbps) throughout\n- 24/7 security with CCTV surveillance\n- Trained staff and experienced wardens\n- Nutritious meals- vegetarian & non-vegetarian options\n- Common areas: Recreation lounges, study rooms, gymnasium\n- Sports facilities: Table tennis, badminton, chess\n- Laundry service available\n- Medical facility on-site\n- Hostel annual fee: ₹40,000 + ₹15,000 mess charges"
+    },
+    {
+      "id": 9,
+      "question": "Tell me about hostel facilities for girls.",
+      "keywords": ["hostel", "girls hostel", "womens hostel", "accommodation", "ladies", "girls"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Girls Hostel Facilities at SECE:\n- Separate, secure girls hostel blocks\n- Single and double occupancy rooms available\n- All rooms equipped with: WiFi, attached bathroom, study table, wardrobe\n- High-speed internet connectivity\n- Female wardens and support staff 24/7\n- Enhanced security with restricted entry and CCTV\n- Nutritious meals with hygiene standards\n- Well-lit common areas, reading lounge, recreation room\n- Gymnasium and yoga classes\n- First-aid and medical support\n- Hostel fee: ₹40,000 per year\n- Mess charges: ₹15,000 per year\n- Community activities and social gatherings organized regularly"
+    },
+    {
+      "id": 10,
+      "question": "What are the main buildings and facilities on campus?",
+      "keywords": ["campus", "infrastructure", "buildings", "facilities", "labs", "library", "auditorium"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Sri Eshwar College campus features:\n- Academic Blocks: A, B, C with 150+ classrooms\n- Laboratories: Civil, Mechanical, Electrical, Electronics, CSE, IT labs\n- Central Library: 50,000+ books, digital resources, study halls\n- Computing Centers: 500+ computers for coding and research\n- Administrative Building: Offices, registrar, finance department\n- Grand Auditorium: 1000+ seating capacity\n- Seminar Halls: 8 halls for presentations and events\n- Sports Complex: Basketball court, volleyball court, cricket ground, badminton courts\n- Cafeteria: Multiple dining areas and food outlets\n- Medical Center: First-aid and emergency services\n- Research & Innovation Center\n- SECE Plaza: Student activity center"
+    },
+    {
+      "id": 11,
+      "question": "What teaching methods and learning resources are available?",
+      "keywords": ["teaching", "learning", "classroom", "laboratory", "resources", "methods", "education"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Our teaching-learning approach includes:\n- Lecture Method: Interactive lectures with multimedia presentations\n- Laboratory Work: Hands-on experience in state-of-the-art labs\n- Project-Based Learning: Industry-relevant projects and capstone projects\n- Case Study Analysis: Real-world problem-solving\n- Seminar Presentations: Student-led discussions and presentations\n- Industrial Visits: Field trips to manufacturing plants and IT companies\n- Expert Guest Lectures: Industry professionals sharing insights\n- Online Resources: Access to NPTEL videos, Coursera, edX\n- Internships: Mandatory internships in industry\n- Mentoring Programs: Faculty mentors for academic and career guidance\n\nOur library provides e-books, journals, research papers, and quiet study spaces."
+    },
+    {
+      "id": 12,
+      "question": "Is SECE affiliated with Anna University?",
+      "keywords": ["affiliation", "anna university", "university", "affiliated", "degree"],
+      "intent": "ADMISSION",
+      "answer": "Yes, Sri Eshwar College of Engineering is proudly affiliated with Anna University - one of India's oldest and most prestigious universities established in 1857. Our affiliation ensures:\n- Degrees recognized nationally and internationally\n- Curriculum developed by Anna University experts\n- Standardized examinations and evaluation\n- Excellent career prospects for graduates\n- Regular academic audits and quality checks\n- Anna University placements cell support\n- Alumni network of 50,000+ professionals\n\nOur students graduate with Anna University B.Tech degrees, which are highly valued by employers worldwide."
+    },
+    {
+      "id": 13,
+      "question": "What scholarship options are available?",
+      "keywords": ["scholarship", "financial aid", "grants", "assistance", "award", "bursary", "funds"],
+      "intent": "FEES",
+      "answer": "Scholarship opportunities at SECE:\n- Merit Scholarship: 50% fee waiver for top 10% students in entrance exam\n- Need-Based Aid: Up to 100% fee assistance for economically weak students\n- SC/ST Scholarship: Government scheme for scheduled castes/tribes\n- OBC Scholarship: For other backward classes\n- Sports Scholarship: 50% fee waiver for national/state-level athletes\n- Corporate Partnerships: Scholarships from industry sponsors\n- Innovation Grants: For students with research ideas\n- Alumni Scholarships: Endowments from successful alumni\n\nFor application: Submit proof of merit/need to Finance Office. Renewable scholarships available based on performance."
+    },
+    {
+      "id": 14,
+      "question": "What sports and athletic facilities are available?",
+      "keywords": ["sports", "athletics", "games", "physical", "fitness", "playing", "field"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Sports and Athletics at SECE:\n- Basketball court with professional standards\n- Volleyball court (indoor and outdoor)\n- Cricket ground with practice nets\n- Badminton courts (4 courts)\n- Chess academy with trained coaches\n- Table tennis tables (8 tables)\n- Gymnasium with modern equipment\n- Athletics track for running and field events\n- Yoga and fitness classes\n- Swimming pool (under development)\n\nWe have dedicated sports coaches and encourage participation in:\n- National competitions\n- Inter-college tournaments\n- State-level sports events\n- Sports day with 50+ events\n- Fitness clubs and training programs\n\nSports management is key to our holistic student development."
+    },
+    {
+      "id": 15,
+      "question": "What cultural and extracurricular clubs are there?",
+      "keywords": ["clubs", "cultural", "extracurricular", "activities", "societies", "groups", "events"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "SECE has 25+ active student clubs:\n- Arts: Music, dance, drama, theatre\n- Technical: Coding, robotics, AI/ML, IoT, cybersecurity\n- Sports: Cricket, badminton, basketball, volleyball, athletics\n- Entrepreneurship: Business clubs, startup incubation\n- Academic: Mathematics, science clubs\n- Social: Environmental awareness, NSS (National Service Scheme)\n- Cultural: Photography, art and craft\n- Innovation: Robotics club, electronics club\n\nActivities include:\n- Freshers' welcome events\n- Techfest: Annual technology festival\n- Culturefest: Cultural competitions\n- Sports day: Inter-class tournaments\n- Guest lectures and workshops\n- Community service projects\n- Annual college magazine and newsletter"
+    },
+    {
+      "id": 16,
+      "question": "Tell me about the computer science department.",
+      "keywords": ["cse", "computer science", "programming", "software", "branch", "department"],
+      "intent": "COURSES",
+      "answer": "Computer Science and Engineering (CSE) at SECE:\n- One of the strongest departments with 100% placement rate\n- Faculty: 20+ experienced professors with PhD degrees\n- Curriculum: Modern programming languages and frameworks\n- Specializations: AI, Machine Learning, Cloud Computing, Cybersecurity\n- Subject areas: Data Structures, Algorithms, Database Management, Web Development\n- Industry partnerships with: Microsoft, Google, Amazon, IBM\n- Placements: Average ₹12 LPA, Highest ₹44 LPA\n- Activities: Coding competitions, hackathons, tech workshops\n- Infrastructure: Modern labs with latest software tools\n- Research: Focus on AI, IoT, and Big Data projects\n- Internship opportunities with top tech companies\n\nCSE graduates work as Software Developers, Data Scientists, Cloud Engineers, and AI Specialists."
+    },
+    {
+      "id": 17,
+      "question": "Tell me about the information technology department.",
+      "keywords": ["it", "information technology", "software", "programming", "branch"],
+      "intent": "COURSES",
+      "answer": "Information Technology (IT) at SECE:\n- Focused on practical application development and automation\n- Faculty: 18+ IT specialists and industry experts\n- Curriculum: Web development, mobile apps, enterprise solutions\n- Core subjects: Programming, databases, networking, software engineering\n- Specializations: Full-stack development, DevOps, Cloud services\n- Top recruiters: Infosys, TCS, Accenture, Cognizant, HCL\n- Average package: ₹9.5 LPA\n- Lab facilities: 2 dedicated computer labs with 100+ systems\n- Projects: Real-world applications and client projects\n- Internships: Mandatory 6-month industry training\n- Campus activities: Coding clubs, app development competitions, tech talks\n\nIT graduates excel in software development, IT support, and business analyst roles."
+    },
+    {
+      "id": 18,
+      "question": "Tell me about the electronics and communication engineering department.",
+      "keywords": ["ece", "electronics", "communication", "signals", "branch", "department"],
+      "intent": "COURSES",
+      "answer": "Electronics and Communication Engineering (ECE) at SECE:\n- Specialization in signals, systems, and communications\n- Faculty: 16+ experts in semiconductor and wireless domains\n- Curriculum: Digital systems, microprocessors, communication theory\n- Specializations: VLSI Design, Embedded Systems, 5G Technology\n- Labs: Equipped with oscilloscopes, signal analyzers, protocol testers\n- Recruiters: Qualcomm, Broadcom, Ericsson, Airtel, Jio\n- Average package: ₹9 LPA\n- Research areas: IoT systems, wireless communication, RF design\n- Projects: Final year design projects in communication technology\n- Industry visits: Semiconductor manufacturing plants\n- Internship opportunities: Telecom and electronics firms\n\nECE graduates work in telecommunication, chip design, and wireless technology sectors."
+    },
+    {
+      "id": 19,
+      "question": "Tell me about the mechanical engineering department.",
+      "keywords": ["mechanical", "mech", "engineering", "branch", "department", "machines"],
+      "intent": "COURSES",
+      "answer": "Mechanical Engineering at SECE:\n- Core engineering discipline with diverse career opportunities\n- Faculty: 14+ experienced mechanical engineers and PhD holders\n- Curriculum: Thermodynamics, fluid mechanics, machine design, manufacturing\n- Specializations: Advanced Manufacturing, Thermal Systems, Robotics\n- Labs: CAD/CAM lab, thermodynamics lab, workshop with CNC machines\n- Recruiters: L&T, Siemens, Bosch, Bajaj, TVS, Ford\n- Average package: ₹8.5 LPA\n- Highest package: ₹28 LPA\n- Projects: Design and fabrication of mechanical systems\n- Industry engagement: Plant visits and guest lectures\n- Internships: 6-month summer internships in manufacturing\n- Research: Advanced materials, sustainable design\n\nMechanical graduates succeed in manufacturing, automotive, and design engineering."
+    },
+    {
+      "id": 20,
+      "question": "Tell me about the electrical engineering department.",
+      "keywords": ["electrical", "eee", "power", "engineering", "branch", "department"],
+      "intent": "COURSES",
+      "answer": "Electrical and Electronics Engineering (EEE) at SECE:\n- Focus on power systems, control systems, and electrical machines\n- Faculty: 15+ electrical engineers with industry experience\n- Curriculum: Circuit theory, electromagnetics, power systems, control systems\n- Specializations: Power Systems, Renewable Energy, Industrial Control\n- Labs: High-voltage lab, power systems lab, control systems lab\n- Recruiters: NTPC, Power Grid, ABB, Siemens, BHEL\n- Average package: ₹8.2 LPA\n- Project areas: Smart grid design, renewable energy systems\n- Industry partnerships: Energy sector companies\n- Internships: Power plants and utility companies\n- Research focus: Sustainable energy and power electronics\n\nEEE graduates work in power generation, distribution, industrial automation, and renewable energy sectors."
+    },
+    {
+      "id": 21,
+      "question": "Tell me about the civil engineering department.",
+      "keywords": ["civil", "civil engineering", "construction", "branch", "infrastructure"],
+      "intent": "COURSES",
+      "answer": "Civil Engineering at SECE:\n- Specialization in infrastructure design and construction\n- Faculty: 13+ civil engineers with project experience\n- Curriculum: Structural analysis, geotechnical engineering, environmental engineering\n- Specializations: Infrastructure development, Water resources, Transportation\n- Labs: Materials testing lab, surveying instruments lab\n- Recruiters: L&T, Gammon Infrastructure, Hindustan Construction, Roads authority\n- Average package: ₹7.5 LPA\n- Projects: Design of buildings, bridges, water supply systems\n- Field work: Site visits to construction projects\n- Internships: Construction sites and consultancy firms\n- Software training: AutoCAD, STAAD Pro, PRIMAVERA\n\nCivil graduates work in infrastructure development, construction management, and environmental projects."
+    },
+    {
+      "id": 22,
+      "question": "How can I apply for admission to SECE?",
+      "keywords": ["apply", "application", "admission process", "enrollment", "register", "procedure"],
+      "intent": "ADMISSION",
+      "answer": "Admission Process at SECE:\n1. Eligibility Check: Pass 10+2 with Physics, Chemistry, Mathematics\n2. Entrance Exam: Appear for JEE Main (for B.Tech)\n3. TNEA Counselling: Register for Anna University TNEA\n4. Choice Filling: Select SECE and your preferred branch\n5. Merit-Based Selection: Selected based on JEE rank and TNEA counselling\n6. Document Verification: Submit original certificates\n7. Fee Payment: Deposit admission fee online\n8. Hostel Allotment: Apply for hostel accommodation\n9. Orientation: Attend fresher's orientation program\n\nDeadline: Follows Anna University schedule (typically June-July)\nContact: admissions@sece.edu.in or call +91-422-2617300\nFor lateral entry (Diploma holders), apply during TANCET counselling."
+    },
+    {
+      "id": 23,
+      "question": "What documents are needed for admission?",
+      "keywords": ["documents", "certificates", "proof", "marks card", "required", "verification"],
+      "intent": "ADMISSION",
+      "answer": "Documents Required for Admission:\n1. 10+2 Certificate: Original and photocopy\n2. JEE Main Score Card: Original admit card and result\n3. TNEA Counselling Certificate: From Anna University\n4. Mark Sheets: 10th and 12th class mark sheets\n5. Transfer Certificate: From your school/previous college\n6. Caste Certificate: If applicable (SC/ST/OBC)\n7. Income Certificate: For scholarship applications\n8. Birth Certificate: Birth proof\n9. Aadhar Card: National ID\n10. PAN Card: For financial transactions\n11. Passport Size Photographs: 4-6 recent photos\n12. Address Proof: Utility bill or ID proof\n13. Medical Certificate: Health check-up report\n14. Bank Details: For fee payment and scholarships\n\nAll documents must be notarized. Originals shown at verification, photocopies submitted."
+    },
+    {
+      "id": 24,
+      "question": "What is the academic calendar and semester schedule?",
+      "keywords": ["academic calendar", "semester", "schedule", "dates", "holidays", "timetable"],
+      "intent": "GENERAL",
+      "answer": "Academic Calendar at SECE:\n- Odd Semester (July-November):\n  - Classes begin: July 15\n  - Mid-term exams: September\n  - End-term exams: November\n  - Holidays: Independence Day (Aug 15), Diwali (2-3 days)\n\n- Even Semester (December-April):\n  - Classes begin: December 1\n  - Mid-term exams: January\n  - End-term exams: April\n  - Holidays: Republic Day (Jan 26), Tamil New Year (mid-April)\n\n- Summer Break: May-June (2 months)\n- Internship Period: May-June (6 weeks for final year)\n\nDaily Schedule:\n- Classes: 8:30 AM - 4:30 PM\n- Lab sessions: Alternating days\n- Library: Open 9 AM - 7 PM\n- Important: Regular attendance (75% minimum) is mandatory."
+    },
+    {
+      "id": 25,
+      "question": "What is the alumni network like?",
+      "keywords": ["alumni", "graduates", "network", "community", "reunion", "associations"],
+      "intent": "GENERAL",
+      "answer": "SECE Alumni Network:\n- Total Alumni: 5000+ professionals across the globe\n- Location: Working in USA, UK, India, Middle East, and major countries\n- Job Roles: Senior developers, managers, C-level executives, entrepreneurs\n- Companies: Fortune 500 companies like Microsoft, Google, Amazon, Accenture\n- Alumni Association: Active since 2015, organizing annual reunions\n- Mentorship: Alumni mentors guide current students on career\n- Placements: Alumni referrals help many students get placed\n- Donations: Alumni fund scholarships for deserving students\n- Events: Annual alumni meet, webinars, reunion celebrations\n- Social Media: Active LinkedIn group with 2000+ members\n- Career Support: Alumni job portal for alumni hiring\n\nOur alumni are proud ambassadors contributing to college's reputation."
+    },
+    {
+      "id": 26,
+      "question": "Does the college offer internship opportunities?",
+      "keywords": ["internship", "training", "industry exposure", "work experience", "apprentice"],
+      "intent": "PLACEMENTS",
+      "answer": "Internship Program at SECE:\n- Duration: 6-8 weeks (mandatory)\n- Timing: Summer after 3rd year\n- Stipend: ₹2,000-₹5,000 per month (varies by company)\n- Selection: Interviews in 6th semester\n- Companies: 100+ internship opportunities from top firms\n- Roles: Software development, data analysis, engineering projects\n- Benefits: Resume building, industry exposure, skill enhancement\n- Conversion: 40% interns get job offers from same company\n- Academic Credit: Internship report counts toward academic evaluation\n- Coordination: Placement cell assists in company matching\n\nMany students convert internships to full-time offers after graduation."
+    },
+    {
+      "id": 27,
+      "question": "Are there research opportunities and innovation programs?",
+      "keywords": ["research", "innovation", "papers", "projects", "publications", "patents"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Research & Innovation at SECE:\n- Research Centers: Innovation lab, IoT lab, AI lab\n- Faculty Research: 50+ faculty members with ongoing research\n- Publications: 200+ papers published annually in journals and conferences\n- Student Projects: Final year projects with industry collaboration\n- Hackathons: Monthly ideation and coding competitions\n- Patent Filing: Support for innovative ideas leading to patents\n- Grants: Government and corporate research funding available\n- Collaborations: With IIT Bombay, Anna University research units\n- Conference Presentations: Students present research at national events\n- Innovation Fund: ₹5 Lakh seed fund for startup ideas\n\nWe encourage entrepreneurship and research-driven learning."
+    },
+    {
+      "id": 28,
+      "question": "What counseling and student support services are available?",
+      "keywords": ["counseling", "support", "mental health", "guidance", "wellness", "student services"],
+      "intent": "GENERAL",
+      "answer": "Student Support Services at SECE:\n- Academic Counseling: Guidance on course selection and study strategies\n- Career Counseling: Professional counselors for career guidance\n- Placement Support: Dedicated placement cell and mock interviews\n- Mental Health: In-house psychologist and peer counselors\n- Medical Facility: On-campus clinic with doctor and first-aid\n- Financial Aid: Special fund for students in financial hardship\n- Student Grievance Cell: Addresses academic and administrative issues\n- Mentoring: Faculty mentors assigned to all students\n- Workshops: Personality development and soft skills training\n- Anti-Ragging: Strict policing and zero-tolerance policy\n- Disability Support: Programs for differently-abled students\n\nWe prioritize student well-being and holistic development."
+    },
+    {
+      "id": 29,
+      "question": "What is the library and digital resource access?",
+      "keywords": ["library", "books", "e-books", "journals", "digital resources", "access", "reading"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Central Library at SECE:\n- Collection: 50,000+ books covering engineering, science, management\n- E-books: Access to 10,000+ digital books and reference materials\n- Journals: 100+ international and national academic journals\n- Online Databases: Springer, IEEE, ACM, SAGE digital libraries\n- NPTEL Access: Free video lectures from NPTEL courses\n- Study Halls: 500+ reading tables with individual study cubicles\n- Computer Access: 50+ computers for research and e-resource access\n- WiFi Enabled: High-speed internet throughout the library\n- Openings: 8 AM - 8 PM on weekdays, 10 AM - 6 PM on weekends\n- Issue Limit: Up to 5 books for 15 days\n- Librarian Support: Expert help in research and information retrieval\n\nThe library is well-maintained and student-friendly."
+    },
+    {
+      "id": 30,
+      "question": "What is the food and dining experience on campus?",
+      "keywords": ["food", "dining", "canteen", "mess", "vegetarian", "meals", "eating"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Food and Dining at SECE:\n- Central Canteen: 300+ seating capacity with variety of cuisines\n- Meals Available: Breakfast, lunch, snacks, dinner\n- Vegetarian & Non-vegetarian: Both options daily\n- South Indian: Idli, dosa, sambar, vegetable kurma\n- North Indian: Chapati, rice, curries\n- Chinese: Noodles, fried rice, chow mein\n- Beverage: Tea, coffee, juices\n- Hostel Mess: Dedicated cook preparing hostel meals\n- Health Standards: Regular inspection and hygiene maintenance\n- Price: Average ₹40-₹60 per meal in canteen\n- Monthly Mess Fee: ₹15,000 includes 3 meals daily\n- Special Diets: Accommodations for allergies and preferences\n- Buffet System: On weekends and special occasions\n\nFood quality is maintained and affordable."
+    },
+    {
+      "id": 31,
+      "question": "Are there any international collaborations or exchange programs?",
+      "keywords": ["international", "exchange", "abroad", "collaboration", "overseas", "global"],
+      "intent": "GENERAL",
+      "answer": "International Collaborations at SECE:\n- Partner Universities: 15+ institutes in USA, Europe, Australia\n- Exchange Programs: Semester exchange and summer programs\n- Student Mobility: Scholarships for international study\n- Faculty Exchange: Professors teaching at partner institutions\n- Research Collaboration: Joint projects with foreign universities\n- Conferences: Students attend international research conferences\n- Distance Learning: Online courses from international universities\n- Guest Lectures: International experts visiting campus\n- Memorandum of Understanding: With renowned global institutions\n- Internship Abroad: Opportunities in USA and Europe\n- Language Programs: English and other languages offered\n- Cultural Exchange: International student visits and cultural programs\n\nWe encourage global perspective and cross-cultural learning."
+    },
+    {
+      "id": 32,
+      "question": "What are the admission deadlines and important dates?",
+      "keywords": ["deadline", "dates", "schedule", "timeline", "important dates", "registration"],
+      "intent": "ADMISSION",
+      "answer": "Important Admission Dates for 2024-25:\n- JEE Main Exam: January 2024\n- TNEA Registration: June 1-30, 2024\n- Choice Filling: July 1-15, 2024\n- Merit List Release: July 25, 2024\n- Counseling Window: July 28 - Aug 5, 2024\n- Document Verification: Aug 6-15, 2024\n- Admission Confirmation Deadline: Aug 20, 2024\n- Fee Payment: Aug 21-23, 2024\n- Classes Begin: July 15, 2024 for returning students\n- New Student Orientation: July 16-18, 2024\n\nNote: These are approximate dates. Check official TNEA website and SECE portal for exact dates. Dates vary yearly as per Anna University schedule."
+    },
+    {
+      "id": 33,
+      "question": "What is the campus location and transportation?",
+      "keywords": ["location", "address", "map", "directions", "transportation", "transport", "travel"],
+      "intent": "GENERAL",
+      "answer": "Sri Eshwar College Location:\n- Address: Sri Eshwar College of Engineering, Vadavalli, Coimbatore-641202\n- Nearest City: Coimbatore (Gateway of South India)\n- Distance from City: 35 km from Coimbatore city center\n- Distance from Airport: 20 km from Coimbatore International Airport\n- Distance from Railway Station: 40 km from Coimbatore Main Station\n- Campus Area: 25 acres with lush green surroundings\n\nTransportation Options:\n- Personal Vehicle: Two-wheeler and four-wheeler parking available\n- College Bus: Free shuttle service within the city\n- Auto-Rickshaw: Readily available at college gates\n- Hostel Location: 5 minutes walk from academic buildings\n- Roads: Well-connected by public highways\n\nThe campus is easily accessible from Coimbatore and nearby cities."
+    },
+    {
+      "id": 34,
+      "question": "What are the laboratory facilities for each branch?",
+      "keywords": ["labs", "laboratory", "facilities", "equipment", "experimental", "practical"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Laboratory Facilities at SECE:\n\nCSE/IT Labs:\n- 3 dedicated computer labs with 150+ systems\n- Software: Linux, Windows, latest programming IDEs\n- Internet speed: 100 Mbps dedicated connection\n\nECE Labs:\n- Microprocessor lab, communication systems lab\n- Equipment: Oscilloscopes, spectrum analyzers, signal generators\n- VLSI design tools and simulation software\n\nMechanical Labs:\n- Thermodynamics lab, fluid mechanics lab\n- CNC machines, lathe, welding equipment\n- CAD/CAM software (AutoCAD, CATIA)\n\nElectrical Labs:\n- Power systems lab, control systems lab\n- High-voltage equipment, safety features\n- MATLAB and Simulink for analysis\n\nCivil Labs:\n- Materials testing lab, surveying instruments\n- Structural analysis software (STAAD Pro)\n- Field work equipment\n\nGeneral Labs:\n- Chemistry lab, physics lab\n- Well-equipped with modern instruments\n\nAll labs are open for student projects outside class hours."
+    },
+    {
+      "id": 35,
+      "question": "How is the classroom teaching and learning environment?",
+      "keywords": ["classroom", "teaching", "learning", "environment", "faculty", "interaction"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Classroom Experience at SECE:\n\nPhysical Setup:\n- Modern classrooms with 60-80 seating capacity\n- Multimedia projectors in all rooms\n- Air-conditioned comfort\n- Note-taking friendly furniture\n- Whiteboards and writing surfaces\n\nTeaching Methods:\n- Interactive lectures with student discussions\n- Case study analysis on real-world problems\n- Problem-solving exercises and quizzes\n- Video presentations and documentaries\n- Concept mapping and visualization\n- Guest lectures from industry experts\n\nFaculty Engagement:\n- Approachable and experienced professors\n- Office hours for student consultation\n- Email support and online help forums\n- Research-focused teaching approach\n- Mentoring for career guidance\n\nLearning Resources:\n- Textbooks and reference materials\n- Online lecture notes and resources\n- Recorded lectures for revision\n- Study groups and peer learning\n- Library support for research\n\nStudent-Faculty Ratio: Approximately 12:1 for personalized attention."
+    },
+    {
+      "id": 36,
+      "question": "What are the rules and regulations for hostel students?",
+      "keywords": ["rules", "regulations", "hostel policies", "conduct", "discipline", "curfew"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Hostel Rules and Regulations at SECE:\n\nEntry and Exit:\n- In-time: 9:00 PM on weekdays, 11:00 PM on weekends\n- Out-time: 8:00 AM next morning\n- Day-out passes: Available for special occasions\n\nRoom Standards:\n- Room to be kept clean and tidy\n- No pets or unauthorized items\n- Furniture and equipment not to be damaged\n- Quiet hours after 10 PM\n\nConduct:\n- No smoking or alcohol consumption\n- Respectful behavior toward staff and others\n- No violence, bullying, or ragging (zero tolerance)\n- Use of common facilities responsibly\n\nFacility Usage:\n- Mess meals as per dining hours\n- Power supply: 24 hours in rooms\n- WiFi access during study and leisure hours\n\nViolations:\n- Minor: Warning or written notice\n- Major: Fines or expulsion from hostel\n- Serious: Disciplinary action by college\n\nAppeal Process: Students can appeal through hostel warden and administration."
+    },
+    {
+      "id": 37,
+      "question": "How are assignments, projects, and exams conducted?",
+      "keywords": ["assignments", "projects", "exams", "assessment", "evaluation", "marks"],
+      "intent": "GENERAL",
+      "answer": "Assessment and Evaluation at SECE:\n\nContinuous Assessment (40%):\n- Assignments: Weekly or bi-weekly submissions\n- Quizzes: Regular short tests on topics covered\n- Class participation: Active involvement in discussions\n- Lab performance: Practical skills and lab reports\n\nMid-term Exams (15%):\n- Written exam covering first half of semester\n- Duration: 1.5-2 hours\n- Covers theory and problem-solving\n- Open-book or closed-book as per course\n\nEnd-term Exams (40%):\n- Comprehensive written exam for full semester\n- Duration: 3 hours\n- Mix of short answer and essay questions\n- Problem-solving and application based\n\nProjects (5%):\n- Final year capstone project\n- Group work on real-world problems\n- Industry mentorship available\n- Presentations and reports\n\nGrading: Letters (O, A+, A, B+, B, C, U) based on marks\nPassing Criteria: Minimum D grade required"
+    },
+    {
+      "id": 38,
+      "question": "What is the gender distribution and diversity among students?",
+      "keywords": ["gender", "diversity", "women", "girls", "boys", "inclusion", "community"],
+      "intent": "GENERAL",
+      "answer": "Diversity and Inclusion at SECE:\n\nGender Distribution:\n- Overall: 25% girls, 75% boys (typical engineering college ratio)\n- CSE: 30% girls, highest among all branches\n- ECE: 20% girls\n- Civil/Mechanical: 10-15% girls\n- Trend: Increasing girl participation year-over-year\n\nWomen Safety:\n- Safe hostel environment with strict access control\n- Female security staff and trained wardens\n- Campus patrol and security measures\n- Counseling support for any issues\n- Anti-harassment and grievance cell\n\nDiversity:\n- Students from Tamil Nadu and other states\n- Representation from SC/ST/OBC categories\n- Religious and cultural diversity\n- Different socioeconomic backgrounds\n\nInclusion Programs:\n- Mentoring for girl students\n- Women in STEM initiatives\n- Diversity scholarships\n- Cultural sensitivity training for all\n\nOur goal: Create inclusive environment for all students to excel."
+    },
+    {
+      "id": 39,
+      "question": "What are the top placement companies and salary trends?",
+      "keywords": ["top companies", "salary", "package", "trending", "highest", "recruiter", "lpa"],
+      "intent": "PLACEMENTS",
+      "answer": "Top Placement Companies and Salary Trends:\n\nTop Recruiters 2024:\n- Microsoft: ₹35-44 LPA\n- Amazon: ₹28-40 LPA\n- Google (internships): ₹1-1.5 LPA\n- Goldman Sachs: ₹25-32 LPA\n- TCS: ₹6-8 LPA\n- Infosys: ₹5-7 LPA\n- Wipro: ₹5-7 LPA\n- Accenture: ₹6-9 LPA\n\nSalary Trends by Branch:\n- CSE: ₹8-15 LPA (average)\n- IT: ₹7-12 LPA (average)\n- ECE: ₹6-10 LPA (average)\n- EEE: ₹6-9 LPA (average)\n- Mechanical: ₹6-8 LPA (average)\n- Civil: ₹5-7 LPA (average)\n\nPlacement Timeline:\n- Pre-placement offers: September-October\n- Main placement drive: October-December\n- Off-campus recruitment: February-April\n- Summer internships: May offer for June joining\n\nStartup Offers: Many students get startup offers with equity"
+    },
+    {
+      "id": 40,
+      "question": "What soft skills and personality development programs are offered?",
+      "keywords": ["soft skills", "personality", "communication", "leadership", "training", "development"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Soft Skills and Personality Development at SECE:\n\nCore Soft Skills Programs:\n- Communication Skills: Public speaking, presentation training\n- Leadership Development: Management skills and team leading\n- Teamwork: Group dynamics and collaboration\n- Problem-solving: Critical thinking and creativity\n- Time Management: Productivity and planning\n\nTraining Modules:\n- Resume writing workshop\n- Interview preparation (mock interviews)\n- Professional etiquette and corporate culture\n- Negotiation skills\n- Emotional intelligence\n\nActivity-Based Learning:\n- Group discussions and debates\n- Group projects and team assignments\n- Leadership roles in clubs and organizations\n- Extracurricular participation\n- Community service projects\n\nTraining Partners:\n- TCS Digital Academy\n- Microsoft Learn programs\n- LinkedIn Learning courses\n- Infosys Foundation programs\n\nDelivery Methods:\n- Workshops (monthly)\n- Online courses (access to Udemy/Coursera)\n- Guest lectures from professionals\n- Peer mentoring programs\n\nOutcomes: Improved interview success rate and better career prospects."
+    },
+    {
+      "id": 41,
+      "question": "How are final year projects and capstones organized?",
+      "keywords": ["project", "capstone", "final year", "design", "implementation", "guidance"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Final Year Projects and Capstones at SECE:\n\nProject Structure:\n- Duration: 6 months (January-June, 3rd and 4th semester)\n- Team Size: 3-4 students per project\n- Selection: Brainstorm and propose ideas October-November\n- Budget: College provides equipment and materials\n\nProject Categories:\n- Software: Web apps, AI/ML, mobile apps\n- Hardware: IoT devices, robotics, electronics\n- Mechanical: Design of machinery, simulations\n- Civil: Infrastructure planning, modeling\n\nGuidance and Support:\n- Faculty advisor: Assigned to each project\n- Weekly evaluation and feedback\n- Colloquium presentations: Regular progress reports\n- Industry mentor: Optional mentor from companies\n\nDeliverables:\n- Project report: 50+ pages technical documentation\n- Prototype: Working model or software demonstration\n- Presentation: Final seminar presentation to judges\n- Demonstration: Live demo to evaluation committee\n\nEvaluation:\n- Faculty evaluation (40%)\n- Industry expert evaluation (40%)\n- Peer evaluation (20%)\n\nOutcomes:\n- Portfolio for job applications\n- Conference publication opportunities\n- Patent filing for innovative ideas"
+    },
+    {
+      "id": 42,
+      "question": "What internship companies and opportunities are there?",
+      "keywords": ["internship", "companies", "opportunities", "roles", "summer", "training"],
+      "intent": "PLACEMENTS",
+      "answer": "Internship Companies and Opportunities:\n\nTop Internship Companies:\n- Software: Microsoft, Google, Amazon, TCS, Infosys, Wipro\n- Finance: Goldman Sachs, JP Morgan, Barclays\n- Consulting: BCG, Deloitte, Accenture\n- Hardware: Apple, Dell, HP\n- Automotive: Ford, BMW, Hyundai\n- Core Industry: L&T, Siemens, ABB\n\nInternship Roles by Branch:\n- CSE/IT: Software developer, data analyst, cloud engineer\n- ECE: Hardware design, embedded systems engineer\n- Mechanical: Manufacturing engineer, design trainee\n- EEE: Power systems engineer, electrical technician\n- Civil: Site engineer, design engineer\n\nStipend and Duration:\n- Stipend: ₹2,000-₹10,000 per month (varies by company)\n- Duration: 6-8 weeks (summer break)\n- Location: On-site or work-from-home options\n\nSelection Process:\n- Resume screening\n- Technical interview\n- HR round\n- Offer letter\n\nConversion Benefits:\n- 40% get direct placement offers\n- Certificate of internship\n- Professional network building\n\nPlacement Cell assists in company matching."
+    },
+    {
+      "id": 43,
+      "question": "Are there any government schemes or grants for students?",
+      "keywords": ["government schemes", "grants", "loans", "subsidy", "assistance", "relief"],
+      "intent": "FEES",
+      "answer": "Government Schemes and Financial Assistance:\n\nScholarships:\n- National Merit Scholarship: For top JEE scorers\n- SC/ST Scholarship: 50% fee waiver for eligible students\n- OBC Scholarship: Financial support for OBC categories\n- EBC Scholarship: For economically backward classes\n- Prime Minister's Scholarship: For select categories\n\nEducation Loans:\n- Government Education Loan: Available from banks\n- Interest subsidy: While studying\n- Repayment grace period: 6-12 months after graduation\n- No collateral required (up to ₹7.5 Lakhs)\n\nState-Level Assistance:\n- Tamil Nadu Engineering Admissions (TNEA): Subsidized fees\n- Government engineering college fee structure\n- State scholarship programs\n\nCollege Assistance:\n- Fee installments (no interest)\n- Merit scholarships (₹1-2 Lakhs per year)\n- Financial emergency funds\n- Student welfare fund\n\nOngoing Programs:\n- Freeships for SC/ST students\n- Half-fee waivers for deserving students\n- Hostel fee concessions\n\nApplication:\n- Apply through college financial aid office\n- Submit income certificate and documents\n- Evaluation and approval process"
+    },
+    {
+      "id": 44,
+      "question": "What are the fees for M.Tech and postgraduate programs?",
+      "keywords": ["mtech", "masters", "pgm", "postgraduate", "fee", "cost", "admission"],
+      "intent": "FEES",
+      "answer": "M.Tech and Postgraduate Programs at SECE:\n\nM.Tech Specializations:\n- Computer Science and Engineering\n- Machine Learning and AI\n- VLSI Design\n- Power Systems\n- Advanced Manufacturing\n\nM.Tech Fee Structure:\n- Tuition Fee: ₹90,000-₹1,20,000 per year\n- Total for 2 years: ₹1,80,000-₹2,40,000\n- Lab and practical fees: Included\n- Hostel fees: ₹40,000 per year\n\nAdmission Requirements:\n- B.Tech/B.E. degree (any branch)\n- GATE score (competitive rank)\n- Merit-based selection\n- Interview round\n\nAdmission Timeline:\n- GATE Exam: January\n- Results: March\n- Admission: June-July\n\nScholarships:\n- GATE scholarship: ₹16,000 + tuition fee\n- Research fellowship: ₹25,000/month\n- Merit scholarships: 25% fee waiver\n\nPlacjobs Offered:\n- Average package: ₹12-18 LPA\n- Software companies, research institutes\n- Doctoral program opportunities\n\nDuration: 2 years (4 semesters)"
+    },
+    {
+      "id": 45,
+      "question": "What is the quality of faculty and their qualifications?",
+      "keywords": ["faculty", "professors", "teachers", "qualifications", "phd", "experience", "expertise"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Faculty Profile and Qualifications:\n\nTotal Faculty Strength: 180+ teachers\n\nEducational Qualifications:\n- PhD holders: 60% of faculty\n- M.Tech/M.E.: 35% of faculty\n- B.Tech: 5% of faculty (pursuing higher studies)\n- International degrees: 25% from abroad\n\nIndustry Experience:\n- Average experience: 12-15 years\n- Industrial sabbaticals: Encouraged every 3 years\n- Consulting work: Active in industry projects\n- Startup involvement: Some faculty are entrepreneurs\n\nResearch Activities:\n- Published papers: 200+ annually\n- Conference presentations: 300+ per year\n- Research grants: ₹5+ Crores attracted\n- Patents filed: 10+ per year\n\nTeaching Methods:\n- Continuous professional development\n- Training in latest tools and software\n- International collaborations\n- Guest lecture facilitators\n\nStudent-Faculty Relationship:\n- Open-door policy for consultations\n- Mentoring and career guidance\n- Supportive learning environment\n- Fair and transparent evaluation\n\nFaculty Recognition:\n- Best teacher awards\n- Research excellence awards\n- State and national recognitions\n\nStability: Low faculty turnover rate ensures continuity."
+    },
+    {
+      "id": 46,
+      "question": "How do I get admission if I have a diploma background?",
+      "keywords": ["diploma", "lateral entry", "tancet", "2nd year", "admission process"],
+      "intent": "ADMISSION",
+      "answer": "Lateral Entry Admission (Diploma Holders) at SECE:\n\nEligibility:\n- 10+2 Pass + 3-year Diploma in Engineering\n- Pass your diploma with minimum 45% marks\n- Any engineering discipline diploma accepted\n\nAdmission Route:\n- Through TANCET (Tamil Nadu Common Entrance Test)\n- Conducted by Anna University\n\nAdmission Process:\n1. Register for TANCET: February-March\n2. Appear for TANCET exam: April\n3. Score in TANCET: Minimum 40-50% required\n4. TNEA Web Counseling: May-June\n5. Choice filling for B.Tech (2nd/3rd year)\n6. Merit-based selection\n7. Document verification\n8. Admission confirmation\n\nEntry Level Options:\n- 2nd Year Entry (after completing 1st year equivalence)\n- 3rd Year Entry (fast-track)\n\nBranch Options:\n- Same as your diploma branch or allied branches\n- Cross-specialization may be allowed\n\nFee Structure:\n- Same as regular B.Tech\n- ₹43,000 per year approximately\n\nDuration to degree:\n- 2nd year entry: 3 years (remaining)\n- 3rd year entry: 2 years (remaining)\n\nAdvantages:\n- Quality education\n- Good placement opportunities\n- Career advancement\n\nContact: admissions@sece.edu.in for lateral entry details."
+    },
+    {
+      "id": 47,
+      "question": "What extracurricular opportunities help in personality development?",
+      "keywords": ["extracurricular", "personality", "development", "clubs", "participation", "growth"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Extracurricular Opportunities for Development:\n\nLeadership Roles:\n- Student council president/secretary\n- Class representatives\n- Club coordinators\n- Event organizers\n- Committee members\n\nTechnical Competitions:\n- Coding contests (HackerRank, CodeChef)\n- Robotics competitions\n- Technical paper presentations\n- Innovation challenges\n- Hackathons (monthly)\n\nSports and Fitness:\n- Team participation in inter-college tournaments\n- Individual sports championships\n- Fitness training programs\n- Sport coaching from professionals\n- Yoga and wellness programs\n\nCultural and Artistic:\n- Music and dance performances\n- Drama and theater productions\n- Art exhibitions\n- Photography competitions\n- Debate and elocution contests\n\nCommunity Service:\n- NSS (National Service Scheme) activities\n- Environmental awareness projects\n- Blood donation drives\n- Social welfare initiatives\n- Disaster relief work\n\nAcademic Excellence:\n- Research paper presentations\n- Journal club participation\n- Seminar organization\n- Workshop coordination\n- Mentoring junior students\n\nOutcomes:\n- Confidence Building\n- Leadership skills\n- Team collaboration\n- Communication ability\n- Time management\n- Network building\n\nCertificates awarded for participation."
+    },
+    {
+      "id": 48,
+      "question": "Can I pursue my passion for a startup while studying?",
+      "keywords": ["startup", "entrepreneurship", "business", "innovation", "incubation", "venture"],
+      "intent": "INFRASTRUCTURE",
+      "answer": "Entrepreneurship and Startup Support at SECE:\n\nIncubation Center:\n- SECE Innovation Hub: Dedicated startup space\n- Office space: Available for student ventures\n- WiFi and computing resources\n- Mentoring from experienced entrepreneurs\n\nFinancial Support:\n- Seed funding: Up to ₹5 Lakhs for innovative ideas\n- No equity dilution initially\n- Government startup grants accessible\n- Angel investor connections\n- Venture capital introductions\n\nMentorship Program:\n- Industry mentors: Seasoned entrepreneurs\n- Technical advisors: Domain experts\n- Business mentors: MBA professionals\n- Legal and compliance guidance\n- Weekly mentoring sessions\n\nStartup Events:\n- Startup hackathons: Every semester\n- Pitch competitions: ₹1-5 Lakhs prize pool\n- Business plan competitions\n- Networking events with investors\n- Founder talks and workshops\n\nSupport Services:\n- Market research assistance\n- Product development guidance\n- Legal entity formation help\n- Tax and compliance support\n- Marketing guidance\n\nBenefits:\n- Flexible class schedule for entrepreneurs\n- Exemption from sports/activity requirements\n- Academic credit for startup work\n- Access to research labs\n- Industry connections\n\nSuccessful Alumni Startups: 50+ running ventures\nJobs Created: 500+ through alumni startups"
+    },
+    {
+      "id": 49,
+      "question": "What is the overall campus experience and student life like?",
+      "keywords": ["campus life", "experience", "student life", "community", "friendship", "memories"],
+      "intent": "GENERAL",
+      "answer": "Campus Life and Student Experience at SECE:\n\nDay-to-Day Experience:\n- Morning: Classes, labs, practical sessions\n- Afternoon: Lunch at canteen, study sessions\n- Evening: Sports, club activities, socializing\n- Night: Library study, hostel activities\n\nWeekend Activities:\n- Outings and field trips\n- Adventure sports\n- Gaming and entertainment\n- Visiting nearby attractions\n- Rest and relaxation\n\nCommunity Living:\n- Diverse friend circles from across India\n- Roommate bonding in hostels\n- Study groups and peer learning\n- Shared meals and celebration of festivals\n- Mutual support during challenges\n\nCultural Events:\n- Annual fest (Techfest): 3-day technology festival\n- Cultural fest: Dance, music, drama shows\n- Fresher's party: Welcome for new students\n- Farewell party: Bid goodbye to seniors\n- Diwali, Tamil New Year celebrations\n\nInfrastructure Comfort:\n- WiFi everywhere on campus\n- Air-conditioned classrooms and hostels\n- Good food in cafeteria\n- Modern sports facilities\n- Safe and secure environment\n\nPersonal Growth:\n- Confidence building\n- Independence and responsibility\n- Leadership development\n- Friendship for life\n- Professional network\n\nMemories:\n- Lifelong friendships\n- Academic achievements\n- Personal milestones\n- Shared experiences\n- Success stories\n\nAlumni Feedback: 95%+ students recommend SECE"
+    },
+    {
+      "id": 50,
+      "question": "I have more specific questions about the college. Who should I contact?",
+      "keywords": ["contact", "query", "help", "support", "inquire", "question", "office"],
+      "intent": "GENERAL",
+      "answer": "Getting Help and Support:\n\nAdmissions Office:\n- Phone: +91-422-2617300 Ext. 102\n- Email: admissions@sece.edu.in\n- Hours: Monday-Friday, 9 AM-5 PM IST\n- Best for: Admission queries, eligibility, process\n\nPlacement Office:\n- Email: placements@sece.edu.in\n- Phone: +91-422-2617300 Ext. 105\n- Best for: Recruitment, internship, placements\n\nFinance Office:\n- Email: finance@sece.edu.in  \n- Phone: +91-422-2617300 Ext. 103\n- Best for: Fees, scholarships, financial aid\n\nHostel Office:\n- Phone: +91-422-2617300 Ext. 104\n- Email: hostel@sece.edu.in\n- Best for: Hostel accommodation, grievances\n\nMain Website: www.sece.edu.in\n- Download prospectus\n- Virtual tour\n- Online application\n- News and announcements\n\nSocial Media:\n- Facebook: /SriEshwarCE\n- LinkedIn: Sri Eshwar College of Engineering\n- Instagram: @srieshwar_engineering\n- Follow for updates and announcements\n\nVisit Campus:\n- Schedule campus tour\n- Meet faculty and students\n- Experience college firsthand\n- Ask questions to college representatives\n\nAlumni Connect:\n- Reach out to current students or alumni\n- Get firsthand college experience feedback"
+    }
+  ]
+}
